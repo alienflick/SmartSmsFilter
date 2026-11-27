@@ -2,7 +2,37 @@
 
 A Kotlin + Jetpack Compose default SMS messenger app with 8-language promotional filtering, on-device ML training, automatic discount voucher extraction, rich link previews, and system-level number blocking.
 
-Developed by **[@peymanthepro](https://github.com/alienflick)**.
+Developed by **[@peymanthepro](https://github.com/alienflick)** · **[Download APKs (v1.0.0)](https://github.com/alienflick/SmartSmsFilter/releases/tag/v1.0.0)**
+
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/showcase_row1.png" alt="Smart SMS — Vouchers, Chat & Link Previews, Themes & Fonts, and 8 Languages" width="100%" />
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/showcase_row2.png" alt="Smart SMS — Voucher Sort Options, Farsi RTL Settings, and About Screen" width="80%" />
+</p>
+
+<details>
+<summary>View individual screenshots side by side</summary>
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/vouchers.png" width="180" alt="Vouchers" /><br /><sub><b>Vouchers</b></sub></td>
+    <td align="center"><img src="docs/screenshots/vouchers_sort.png" width="180" alt="Sort Vouchers" /><br /><sub><b>Voucher Sorting</b></sub></td>
+    <td align="center"><img src="docs/screenshots/chat_links.png" width="180" alt="Chat &amp; Link Previews" /><br /><sub><b>Chat &amp; Link Previews</b></sub></td>
+    <td align="center"><img src="docs/screenshots/themes_fonts.png" width="180" alt="Themes &amp; Persian Fonts" /><br /><sub><b>Themes &amp; Fonts</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/languages.png" width="180" alt="8 Languages" /><br /><sub><b>8 Languages</b></sub></td>
+    <td align="center"><img src="docs/screenshots/farsi_rtl.png" width="180" alt="Farsi RTL" /><br /><sub><b>Farsi RTL</b></sub></td>
+    <td align="center"><img src="docs/screenshots/about.png" width="180" alt="About" /><br /><sub><b>About</b></sub></td>
+    <td></td>
+  </tr>
+</table>
+
+</details>
 
 ## Features
 - **Default SMS app (`RoleManager.ROLE_SMS`):** Sends and receives SMS directly through Android's telephony provider and shared SMS/MMS storage, with dual-SIM selector and per-message operator labels.
